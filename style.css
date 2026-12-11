@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+/* ### Primary */
+
+--green-500: hsl(158, 36%, 37%);
+--green-700: hsl(158, 42%, 18%);
+
+/* ### Neutral */
+
+--black: hsl(212, 21%, 14%);
+--grey: hsl(228, 12%, 48%);
+--cream: hsl(30, 38%, 92%);
+--white: hsl(0, 0%, 100%);
+/* Font  */
+
+--ff-heading:'Montserrat', sans-serif;
+--ff-body:'Fraunces' , 'serif';
+
+/* Font size */
+    --fs-body : 0.875rem;
+    /* speace */
+
+    --space:1rem;
+}
+body {
+    font-family: var(--ff-body);
+    font-weight: 500;
+    background-color: var(--cream);
+    font-size: var(--fs-body);
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    margin: 0  auto;
+    min-height:100vh;
+}
+article {
+    width: 375px;
+    border-radius: var(--space);
+    overflow: hidden;
+    font-family: var(--ff-body);
+    
+}
+
+p {
+    color: var(--grey);
+    margin-top: var(--space);
+    line-height: 1.5;
+
+}
+img {
+    width: 100%;
+    display: block;
+    object-fit:cover;
+    background-color: var(--white);
+    overflow: hidden;
+
+}
+#Perfume {
+    letter-spacing: 0.5rem;
+    text-transform: uppercase;
+}
+h1{
+    margin-top: var(--space);
+    font-family: var(--ff-heading);
+    font-weight: 700;
+
+}
+.summary {
+    background-color: var(--white);
+    padding: var(--space) calc(var(--space) *3  )    ;
+}
+#product-price {
+    display: flex;
+    align-items: center;
+    gap:var(--space)
+}
+#price {
+    color: var(--green-500);
+    font-weight: 700;
+    font-size: calc(var(--fs-body) * 2.5);
+}
+#card-btn {
+    display: block;
+    width: 100%;
+    padding: 0.5em;
+    background-color: var(--green-500);
+    font-size: calc(var(--fs-body) * 1.5);
+    color: var(--white);
+    border-radius: 8px;
+    margin-top:var(--space);
+    border: none;
+}
+
+#card-btn:hover {
+    background-color: var(--green-700);
+}
+#card-btn::before {
+    content:url("./images/icon-cart.svg");
+    padding-right: 12px;
+
+}
+
+@media (min-width: 768px) {
+    article {
+        width: 640px;
+        display: grid;
+        grid-template-columns: 1fr 1fr ;
+    }
+
+
+}
