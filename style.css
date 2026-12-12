@@ -17,8 +17,8 @@
 --white: hsl(0, 0%, 100%);
 /* Font  */
 
---ff-heading:'Montserrat', sans-serif;
---ff-body:'Fraunces' , 'serif';
+--ff-heading: 'Fraunces' , sans-serif;
+--ff-body: , 'Montserrat' ,'serif';
 
 /* Font size */
     --fs-body : 0.875rem;
@@ -62,7 +62,7 @@ img {
     overflow: hidden;
 
 }
-#Perfume {
+.category  {
     letter-spacing: 0.5rem;
     text-transform: uppercase;
 }
@@ -76,17 +76,17 @@ h1{
     background-color: var(--white);
     padding: var(--space) calc(var(--space) *3  )    ;
 }
-#product-price {
+.product-price {
     display: flex;
     align-items: center;
     gap:var(--space)
 }
-#price {
+.price {
     color: var(--green-500);
     font-weight: 700;
     font-size: calc(var(--fs-body) * 2.5);
 }
-#card-btn {
+.card-btn {
     display: block;
     width: 100%;
     padding: 0.5em;
@@ -98,10 +98,10 @@ h1{
     border: none;
 }
 
-#card-btn:hover , #card-btn:focus-visible {
+.card-btn:hover , .card-btn:focus-visible , .card-btn:active {
     background-color: var(--green-700);
 }
-#card-btn::before {
+.card-btn::before {
     content:url("./images/icon-cart.svg");
     padding-right: 12px;
 
