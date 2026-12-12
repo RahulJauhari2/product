@@ -26,6 +26,9 @@
 
     --space:1rem;
 }
+.attribution {
+    text-align: center;
+}
 body {
     font-family: var(--ff-body);
     font-weight: 500;
@@ -38,7 +41,7 @@ main{
     align-items:center;
     justify-content: center;
     margin: 0  auto;
-    min-height:100vh;
+    min-height:calc(100vh - 2rem);
 }
 article {
     width: min(375px , 100%);
