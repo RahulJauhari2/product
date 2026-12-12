@@ -24,9 +24,9 @@ Users should be able to:
 
 ### Screenshot
 
-![Desktop Design](./design/desktop-design.jpg)
-![Desktop Design Active State ](./design/active-states.jpg)
-![Mobile Design  ](./design/mobile-design.jpg)
+![Desktop Design](./captured/Desktop_view.png)
+![Desktop Design Active State ](./captured/Active_state.png)
+![Mobile Design  ](./captured/Mobile_view.jpeg)
 
 
 
