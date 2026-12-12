@@ -41,7 +41,7 @@ main{
     min-height:100vh;
 }
 article {
-    width: 375px;
+    width: min(375px , 100%);
     border-radius: var(--space);
     overflow: hidden;
     font-family: var(--ff-body);
@@ -98,7 +98,7 @@ h1{
     border: none;
 }
 
-#card-btn:hover {
+#card-btn:hover , #card-btn:focus-visible {
     background-color: var(--green-700);
 }
 #card-btn::before {
@@ -113,6 +113,8 @@ h1{
         display: grid;
         grid-template-columns: 1fr 1fr ;
     }
-
+    p {
+        margin-top: calc(var(--space) * 2 ) ;
+    }
 
 }
