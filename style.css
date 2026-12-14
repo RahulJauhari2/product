@@ -121,7 +121,7 @@ h1{
 @media (min-width: 768px) {
     article {
         width: 640px;
-        max-height: 500px;
+        max-height: 510px;
         display: grid;
         grid-template-columns: 1fr 1fr ;
     }
